@@ -1,0 +1,10 @@
+# Video clips behind the home page hero, in order.
+# One line per clip:  file name (no extension) | caption | machine in the clip | its price
+# The hero price changes to match whichever clip is playing.
+# Each clip needs NAME.mp4 and a poster NAME.jpg in this folder.
+# Keep clips short (6-10 s), silent and around 1-2 MB.
+mega-six-skewers | Six skewers turning on the chain drive | Large Chain Drive | 1099
+chicken-and-lamb | Chicken and lamb on the big spits | Mega Souvla | 1399
+yeeros-on-the-hooded | Yeeros turning in the Hooded Souvla | Hooded Souvla | 649
+carving-the-yeeros | Carving the yeeros | Hooded Souvla | 649
+smoke-and-coals | Smoke off the coals | Mega Souvla | 1399
